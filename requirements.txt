@@ -1,0 +1,14 @@
+# SQL Database Agent (From Scratch)
+# Assignment: Build-Your-Own SQL Database Agent
+# Dependencies for LLM-based ReAct agent
+
+# LLM Client Library (Required)
+google-generativeai>=0.3.0
+
+# Environment Variable Management (Required)
+python-dotenv>=1.0.0
+
+# Result Formatting (Optional but recommended)
+tabulate>=0.9.0
+
+# Note: sqlite3 is part of Python's standard library (no installation needed)
